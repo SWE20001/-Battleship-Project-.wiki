@@ -32,3 +32,15 @@ none
 * 1 in Structure
 	* 1 in function under the structure
 * 5 in methids
+
+### MenuController.vb
+* 1 in class
+* 1 in ReadOnlt method
+* 12 in method
+* 3 in function
+
+### UtilityFunctions.vb
+* 1 in class
+* 4 in method
+* 1 in property method
+* 1 in function
