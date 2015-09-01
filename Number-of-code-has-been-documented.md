@@ -1,46 +1,80 @@
-##src file
-### DeploymentController.vb
-* 1 in class
-* 3 in method
-* 1 in function
+## src
+DeploymentController.vb
+* 5
 
-### DiscoveryController.vb
-* 1 in class
-* 3 in method
+DiscoveryController.vb
+* 4
 
-### EndingGameController.vb
-* 1 in class
-* 2 in method
+EndingGameController.vb
+* 3
 
-### GameController.vb
-* 1 in class
-* 3 in property method
-* 17 in method
+GameController.vb
+* 21
 
-### GameLogic.vb
-none
+GameLogic.vb
+* none
 
-### GameResources.vb
-* 5 in finction
+GameResources.vb
+* 5
 
-### GameState.vb
-* 1 in enum
-* 8 in enum object
+GameState.vb
+* 9
 
-### HighScoreController.vb
-* 1 in class
-* 1 in Structure
-	* 1 in function under the structure
-* 5 in methids
+HighScoreController.vb
+* 8
 
-### MenuController.vb
-* 1 in class
-* 1 in ReadOnlt method
-* 12 in method
-* 3 in function
+MenuController.vb
+* 17
 
-### UtilityFunctions.vb
-* 1 in class
-* 4 in method
-* 1 in property method
-* 1 in function
+UtilityFunctions.vb
+* 7
+
+##src/Model 
+
+AIHardPlayer.vb
+* 20
+
+AIMediumPlayer.vb
+* 7
+
+AIOption.vb
+* 4
+ 
+AIPlayer.vb
+* 11
+
+AttackResult.vb 
+* 9
+
+BattleShipsGame.vb
+* 7
+
+Direction.vb
+* 3
+
+ISeaGrid.vb 
+* 4
+
+Player.vb
+* 13
+
+ResultOfAttack.vb
+* 6
+
+SeaGrid.vb
+* 11
+
+SeaGridAdapter.vb
+* 8
+
+Ship.vb
+* 9
+
+ShipName.vb
+* 1
+
+Tile.vb
+* 9
+
+TileView.vb
+* 5
