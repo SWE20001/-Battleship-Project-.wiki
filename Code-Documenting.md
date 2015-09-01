@@ -2,6 +2,8 @@ When we do code converting, we should keep the document of the code. Although co
 
 In C#,  code documenting is done with XML.
 
+# Number of code has been documented
+
 ## src
 DeploymentController.vb
 * 5
