@@ -1,3 +1,7 @@
+When we do code converting, we should keep the document of the code. Although code documenting will not affect any logic of the code, it helps reader/user/developer of the program understand what the classes, methods, and properties do quickly, easily and clearly. 
+
+In C#,  code documenting is done with XML.
+
 ## src
 DeploymentController.vb
 * 5
