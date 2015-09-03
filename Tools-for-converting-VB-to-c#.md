@@ -1,5 +1,5 @@
 ## teleril.com
-**Online converter: <br>http://converter.telerik.com/**
+**Online converter <br>http://converter.telerik.com/**
 <br><br>
 The web teleril.com can convert code from VB to C# directly. 
 <br><br>
