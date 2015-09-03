@@ -11,10 +11,10 @@ Copy VB code to left box of the web, click concert code to get the C# code in th
 <br><br>
 It is a plug-in to convert VB to c# of visual studio.To use it, we first need to have the visual studio installed. <br><br>
 To concert, copy or load the VB code/file to the plug-in.<br>
-https://visualstudiogallery.msdn.microsoft.com/cc8da841-f978-4c3e-8397-c820bd57298c
-![](https://visualstudiogallery.msdn.microsoft.com/cc8da841-f978-4c3e-8397-c820bd57298c/image/file/37495/11/screenshot.png?Id=37495)<br><br>
-Avantage: easy to use, do not need to install extra things, 
 
+https://visualstudiogallery.msdn.microsoft.com/cc8da841-f978-4c3e-8397-c820bd57298c
+
+![](https://visualstudiogallery.msdn.microsoft.com/cc8da841-f978-4c3e-8397-c820bd57298c/image/file/37495/11/screenshot.png?Id=37495)
 ##sharpdevelop.net
 **Online converter**
 <br><br>
