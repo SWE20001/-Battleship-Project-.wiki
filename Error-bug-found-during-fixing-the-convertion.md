@@ -1,2 +1,2 @@
 ## DeploymentController.cs
-missing HumanPlayer -> may be need to add "HumanPlayer" Class
+missing HumanPlayer -> may need to add "HumanPlayer" Class
