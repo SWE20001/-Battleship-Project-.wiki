@@ -2,9 +2,9 @@
 missing HumanPlayer -> may need to add "HumanPlayer" Class
 
 ##DiscoveryController.cs
-missing Attack method
-missing DrawField method
-missing DrawMessage method
-missing DrawSmallField method
-missing HumanPlayer -> may need to add "HumanPlayer" Class
+missing Attack method<br>
+missing DrawField method<br>
+missing DrawMessage method<br>
+missing DrawSmallField method<br>
+missing HumanPlayer -> may need to add "HumanPlayer" Class<br>
 CELL_HEIGHT  CELL_GAP ?????
