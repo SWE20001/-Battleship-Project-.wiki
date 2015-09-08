@@ -1,6 +1,2 @@
-## VB
-* write it here
-
-
-## CSharp
-* write it here
+* back button in high score page
+* 
