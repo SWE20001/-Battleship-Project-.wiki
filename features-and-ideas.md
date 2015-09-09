@@ -4,7 +4,7 @@
 3. would be great if we can add a docks to put the weapons on it.
 4. create siren sound effects and alarm when the enemy near or radar (red alert).
 5. users should be able to see the interface clearly with sounds effects.
-6. 
+
 
 
 ## Ideas 
