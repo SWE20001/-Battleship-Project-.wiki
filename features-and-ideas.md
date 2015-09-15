@@ -8,7 +8,7 @@
 
 
 ## Ideas 
-1.ships should be horizontally or vertically. 
-2.it shouldnt be in diagonally way. 
-3. ships should not be overlapping each other. 
+1.ships should be horizontally or vertically. <br>
+2.it shouldnt be in diagonally way. <br>
+3. ships should not be overlapping each other.<br> 
 4. maybe we can add more multi ship battles.
